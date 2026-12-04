@@ -1,0 +1,11 @@
+# Raw datasets (too large for GitHub)
+steam-data/
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.RDataTmp
+.RDataTmp1
+.Rhistory
