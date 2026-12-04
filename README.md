@@ -10,7 +10,7 @@ Five segments emerged: Collector-Writers, Casual Brief Reviewers, Deep Players, 
 
 ## Reproduce
 
-1. Download `steam_new.json` from the [Steam datasets page](https://cseweb.ucsd.edu/~jmcauley/datasets.html#steam_data) into a `steam-data/` folder.
+1. Download `steam_new.json` from the [Steam datasets page (Version 2: Review Data)](https://cseweb.ucsd.edu/~jmcauley/datasets.html#steam_data) into a `steam-data/` folder.
 2. Run `python convert-data.py`.
 3. Run `steam-player-segmentation.R` in R (requires data.table, ggplot2 and cluster).
 
